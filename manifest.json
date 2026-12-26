@@ -1,16 +1,12 @@
 {
-  "id": "/",
   "name": "AYDREX",
   "short_name": "AYDREX",
   "description": "Tu tienda de aplicaciones premium.",
-  "start_url": "https://aydrex.blogspot.com/",
-  "scope": "https://aydrex.blogspot.com/",
+  "start_url": "https://aydrex.blogspot.com",
   "display": "standalone",
   "background_color": "#05080d",
-  "theme_color": "#09111a",
+  "theme_color": "#00ffcc",
   "orientation": "portrait-primary",
-  "lang": "es",
-  "dir": "ltr",
   "icons": [
     {
       "src": "https://raw.githubusercontent.com/yefersithopro7143/AYDREX-Resources/main/APP-192x.png",
@@ -24,5 +20,8 @@
       "type": "image/png",
       "purpose": "any"
     }
-  ]
+  ],
+  "id": "aydrex-app",
+  "lang": "es",
+  "dir": "ltr"
 }
